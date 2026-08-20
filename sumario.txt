@@ -1,3 +1,0 @@
-SUMÁRIO
-
-1 - Fundamento Git
